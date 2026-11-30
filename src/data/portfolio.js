@@ -10,14 +10,16 @@ export const pages = [
 export const logo = name => import.meta.env.BASE_URL + 'logos/' + name + '.svg';
 export const tools = [
   { name: 'React', logo: logo('react') }, { name: 'HTML5', logo: logo('html5') },
-  { name: 'CSS', logo: logo('css') }, { name: 'JavaScript', logo: logo('javascript') },
+  { name: 'CSS', logo: logo('css') }, { name: 'Vanilla JavaScript', logo: logo('javascript') },
+  { name: 'Python', logo: logo('python') }, { name: 'Rust', logo: logo('rust') },
   { name: 'Tailwind CSS', logo: logo('tailwindcss') }, { name: 'ASP.NET Core', logo: logo('dotnet') },
   { name: 'PostgreSQL', logo: logo('postgresql') }, { name: 'Solidity', logo: logo('solidity') },
   { name: 'Ethereum', logo: logo('ethereum') }, { name: 'GitHub', logo: logo('github') },
   { name: 'Codex', logo: logo('codex') },
 ];
 export const skillLogos = {
-  React: 'react', HTML5: 'html5', CSS: 'css', JavaScript: 'javascript',
+  React: 'react', HTML5: 'html5', CSS: 'css', 'Vanilla JavaScript': 'javascript',
+  Python: 'python', Rust: 'rust',
   'Tailwind CSS': 'tailwindcss', Bootstrap: 'bootstrap',
   PHP: 'php', 'C#': 'csharp', '.NET': 'dotnet', 'Razor Views': 'dotnet',
   'ASP.NET Core': 'dotnet', 'Entity Framework Core': 'dotnet',
@@ -92,8 +94,8 @@ export const projects = [
 ];
 export const expertise = [
   { number: '01', icon: 'code', title: 'Web development', subtitle: 'From the interface to the database.', description: 'Responsive interfaces and structured back ends, with an emphasis on clear architecture and practical functionality.', groups: [
-    { title: 'Front end', items: ['React', 'HTML5', 'CSS', 'JavaScript', 'Tailwind CSS', 'Bootstrap', 'Razor Views'] },
-    { title: 'Back end', items: ['PHP', 'C#', '.NET', 'ASP.NET Core', 'Entity Framework Core', 'PostgreSQL'] },
+    { title: 'Front end', items: ['React', 'HTML5', 'CSS', 'Vanilla JavaScript', 'Tailwind CSS', 'Bootstrap', 'Razor Views'] },
+    { title: 'Back end', items: ['PHP', 'C#', '.NET', 'ASP.NET Core', 'Entity Framework Core', 'PostgreSQL', 'Python', 'Rust'] },
   ], practices: ['SQL Server', 'Clean Architecture', 'Design Systems'] },
   { number: '02', icon: 'cube', title: 'Blockchain development', subtitle: 'Exploring the decentralized web.', description: 'Smart contracts and Web3 development are part of my technical focus, alongside the tools that connect applications to blockchain networks.', groups: [
     { title: 'Contracts & ecosystems', items: ['Solidity', 'Ethereum', 'Polkadot'] },
